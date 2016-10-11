@@ -21,7 +21,11 @@ http://mew.cx/pn3
 
 **Bold**
 
-_combinations __are__ allowed_
+_combinations **are** allowed_
+
+**bold _and_ italic**
+
+~~strikethrough~~
 
 Image: ![alt text](url)
 
@@ -33,16 +37,24 @@ fenced code block
 
 A<sup>1</sup><sub>2</sub>
 
-after
+code is `quoted like this` inline
 
 A blockquote follows:
 > this is the first<br>
 > then second
 
-* List 1
-* list 2
+- List 1
+- list 2
  * sublist 1
  * sublist 2
+
+1. numbered
+2. again
+3. and again
+
+-----
+
+&copy; copyright 2016
 
 @mew-cx
 
